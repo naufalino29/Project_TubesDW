@@ -1,0 +1,37 @@
+/* vadla-lake.css – gaya khusus halaman Vadla Lake
+   Dimuat setelah style.css. Berisi tata letak halaman detail
+   dan aksen warna danau (biru air) dan flamingo (merah muda). */
+:root{--water:#6fa8c9;--flamingo:#e58aa0}
+
+/* tata letak halaman detail */
+.detail{max-width:760px;padding-block:2rem 4rem}
+.back-link{display:inline-block;margin-bottom:1.2rem}
+.detail-card{background:var(--panel);border:1px solid var(--line);border-radius:1.4rem 0 1.4rem 0;overflow:hidden}
+.gallery-main img{display:none;width:100%;height:340px;object-fit:cover;background:linear-gradient(135deg,#1f3a22,#0b1a10)}
+#g1:checked ~ .gallery-main .gm1,#g2:checked ~ .gallery-main .gm2,#g3:checked ~ .gallery-main .gm3{display:block}
+.gallery-thumbs{display:flex;gap:.6rem;padding:.7rem 1.2rem 0}
+.gallery-thumbs label{cursor:pointer;border:2px solid var(--line);border-radius:.5rem;overflow:hidden;line-height:0;opacity:.7}
+.gallery-thumbs img{width:64px;height:48px;object-fit:cover;background:var(--night)}
+#g1:checked ~ .gallery-thumbs label[for=g1],#g2:checked ~ .gallery-thumbs label[for=g2],#g3:checked ~ .gallery-thumbs label[for=g3]{border-color:var(--amber);opacity:1}
+#g1:focus-visible ~ .gallery-thumbs label[for=g1],#g2:focus-visible ~ .gallery-thumbs label[for=g2],#g3:focus-visible ~ .gallery-thumbs label[for=g3]{outline:3px solid var(--amber);outline-offset:2px}
+.detail-body{padding:1.5rem 1.5rem 2rem}
+.detail-body h1{color:var(--amber);font-size:clamp(1.6rem,4vw,2.2rem);font-weight:700}
+.detail-body p{font-family:var(--serif);max-width:42em}
+.pills{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:1rem 0}
+.pills li{border:1px solid var(--line);background:var(--night);border-radius:999px;padding:.15rem .9rem;font-size:.85rem;color:var(--muted)}
+.stars{color:var(--amber);letter-spacing:.1em}
+.detail-h{font-size:1.2rem;color:var(--amber)}
+.hashtags{color:var(--moss);font-size:.9rem}
+.detail-body hr{border-color:var(--line);opacity:1}
+.posted{display:flex;align-items:center;gap:.7rem;color:var(--muted)}
+@media (max-width:575.98px){.gallery-main img{height:240px}}
+
+
+/* aksen khusus Vadla Lake */
+.detail-card{border-color:var(--water)}
+.detail-body h1{border-left:4px solid var(--flamingo);padding-left:.9rem}
+.pills li{border-color:var(--flamingo);color:var(--text)}
+.hashtags{color:var(--water)}
+.back-link{color:var(--water)}
+.gallery-thumbs label{border-color:var(--water)}
+.avatar{border-color:var(--flamingo);color:var(--flamingo)}

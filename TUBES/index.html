@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hiden Spots – Tempat tersembunyi yang layak dicari</title>
+  <meta name="description" content="Kumpulan tempat tersembunyi: ngarai, air terjun, kafe, dan jalur sepi yang jarang masuk peta wisata.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="navbar navbar-expand-lg navbar-dark" aria-label="Navigasi utama">
+    <div class="container">
+      <a class="navbar-brand brand" href="#beranda">
+        <span class="brand-mark" aria-hidden="true"></span>Hiden Spots
+      </a>
+      <input type="checkbox" id="navToggle" class="nav-check visually-hidden" aria-label="Buka atau tutup menu">
+      <label class="navbar-toggler" for="navToggle"><span class="navbar-toggler-icon"></span></label>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#beranda">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tempat">Tempat</a></li>
+          <li class="nav-item"><a class="nav-link" href="#cara-kerja">Cara kerja</a></li>
+          <li class="nav-item"><a class="nav-link" href="#kirim">Kirim tempat</a></li>
+          <li class="nav-item ms-lg-2"><a class="btn btn-spot btn-sm" href="design-process.html">Proses desain</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section id="beranda" class="hero">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8 hero-body">
+          <p class="kicker">Adventure</p>
+          <h1>Dismals Canyon</h1>
+          <p class="hero-quote">“I think we took the wrong trail.” Itu percakapan kami lima menit sebelum menemukan tempat ini. Lumut setebal karpet, tangga batu yang basah, dan cahaya hijau yang jatuh dari sela pohon.</p>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="#tempat" class="btn btn-spot btn-lg">Jelajahi tempat</a>
+            <a href="#modalTips" class="btn btn-ghost btn-lg">Tips sebelum berangkat</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARDS -->
+  <section id="tempat" class="section">
+    <div class="container">
+      <h2 class="section-title">Enam tempat yang tidak ada di brosur</h2>
+      <p class="section-lead">Semua dikirim dan dicoba sendiri oleh pembaca. Pilih satu, lalu cek jalurnya sebelum berangkat.</p>
+      <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+          <article class="card spot-card h-100">
+            <div class="card-media">
+              <img src="img/dismals-canyon.jpg" class="card-img-top" alt="Foto Dismals Canyon">
+              <span class="pill-loc">Alabama, AS &bull; Ngarai</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Dismals Canyon</h3>
+              <p class="card-sub">Dismals Canyon, Phil Campbell, Alabama</p>
+            </div>
+            <div class="card-author">
+              <span class="avatar" aria-hidden="true">RO</span>
+              <span class="author-name">@Robert</span>
+              <label class="like" title="Suka"><input type="checkbox" class="visually-hidden" aria-label="Suka Dismals Canyon"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.8 4.5 6.6 4.5c2 0 3.7 1.1 5.4 3 1.7-1.9 3.4-3 5.4-3 3.8 0 5.7 3.9 4.2 7.3C19.5 16.4 12 21 12 21z"/></svg></label>
+            </div>
+            <div class="card-body pt-0">
+              <p class="card-text">“I think we took the wrong trail.” Itu percakapan kami lima menit sebelum menemukan tempat ini. Lumut setebal karpet dan cahaya hijau dari sela pohon...</p>
+              <a href="dismals-canyon.html" class="btn btn-readmore">Read more</a>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <article class="card spot-card h-100">
+            <div class="card-media">
+              <img src="img/vadla-lake.jpg" class="card-img-top" alt="Foto Vadla Lake">
+              <span class="pill-loc">Desa Vadla, Ahmedabad &bull; Alam</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Vadla Lake – Rahasia Pengamatan Burung Terbaik di Ahmedabad</h3>
+              <p class="card-sub">Vadla Lake / Lahan Basah Vadla (titik singgah migrasi Sukhdisar), Desa Vadla, Ahmedabad</p>
+            </div>
+            <div class="card-author">
+              <span class="avatar" aria-hidden="true">RO</span>
+              <span class="author-name">@Robert</span>
+              <label class="like" title="Suka"><input type="checkbox" class="visually-hidden" aria-label="Suka Vadla Lake"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.8 4.5 6.6 4.5c2 0 3.7 1.1 5.4 3 1.7-1.9 3.4-3 5.4-3 3.8 0 5.7 3.9 4.2 7.3C19.5 16.4 12 21 12 21z"/></svg></label>
+            </div>
+            <div class="card-body pt-0">
+              <p class="card-text">Saat ribuan turis memadati Nalsarovar setiap musim dingin, hanya 22 km dari sana ada tempat yang hampir tidak pernah dibicarakan...</p>
+              <a href="Readmore/vadla_lake.html" class="btn btn-readmore">Read more</a>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <article class="card spot-card h-100">
+            <div class="card-media">
+              <img src="img/curug-sembunyi.jpg" class="card-img-top" alt="Foto Curug Sembunyi">
+              <span class="pill-loc">Hutan pinus, Jawa Barat &bull; Air terjun</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Curug Sembunyi</h3>
+              <p class="card-sub">Curug Sembunyi, 30 menit jalan kaki dari warung terakhir</p>
+            </div>
+            <div class="card-author">
+              <span class="avatar" aria-hidden="true">SI</span>
+              <span class="author-name">@Sinta</span>
+              <label class="like" title="Suka"><input type="checkbox" class="visually-hidden" aria-label="Suka Curug Sembunyi"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.8 4.5 6.6 4.5c2 0 3.7 1.1 5.4 3 1.7-1.9 3.4-3 5.4-3 3.8 0 5.7 3.9 4.2 7.3C19.5 16.4 12 21 12 21z"/></svg></label>
+            </div>
+            <div class="card-body pt-0">
+              <p class="card-text">Tiga puluh menit berjalan kaki dari warung terakhir. Tidak ada papan petunjuk, hanya suara air yang makin dekat...</p>
+              <a href="curug-sembunyi.html" class="btn btn-readmore">Read more</a>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <article class="card spot-card h-100">
+            <div class="card-media">
+              <img src="img/kopi-ujung-gang.jpg" class="card-img-top" alt="Foto Kopi Ujung Gang">
+              <span class="pill-loc">Kota lama, Bandung &bull; Kafe</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Kopi Ujung Gang</h3>
+              <p class="card-sub">Kopi Ujung Gang, gang kecil di belakang pasar lama</p>
+            </div>
+            <div class="card-author">
+              <span class="avatar" aria-hidden="true">DI</span>
+              <span class="author-name">@Dimas</span>
+              <label class="like" title="Suka"><input type="checkbox" class="visually-hidden" aria-label="Suka Kopi Ujung Gang"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.8 4.5 6.6 4.5c2 0 3.7 1.1 5.4 3 1.7-1.9 3.4-3 5.4-3 3.8 0 5.7 3.9 4.2 7.3C19.5 16.4 12 21 12 21z"/></svg></label>
+            </div>
+            <div class="card-body pt-0">
+              <p class="card-text">Hanya delapan kursi, dua pilihan kopi, dan pemilik yang hafal pelanggannya. Tidak ada papan nama...</p>
+              <a href="kopi-ujung-gang.html" class="btn btn-readmore">Read more</a>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <article class="card spot-card h-100">
+            <div class="card-media">
+              <img src="img/bukit-senja.jpg" class="card-img-top" alt="Foto Bukit Senja">
+              <span class="pill-loc">Lereng barat, Yogyakarta &bull; Bukit</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Bukit Senja</h3>
+              <p class="card-sub">Bukit Senja, jalur pendek dari desa terdekat</p>
+            </div>
+            <div class="card-author">
+              <span class="avatar" aria-hidden="true">RO</span>
+              <span class="author-name">@Robert</span>
+              <label class="like" title="Suka"><input type="checkbox" class="visually-hidden" aria-label="Suka Bukit Senja"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.8 4.5 6.6 4.5c2 0 3.7 1.1 5.4 3 1.7-1.9 3.4-3 5.4-3 3.8 0 5.7 3.9 4.2 7.3C19.5 16.4 12 21 12 21z"/></svg></label>
+            </div>
+            <div class="card-body pt-0">
+              <p class="card-text">Tanjakan pendek, pemandangan luas. Datang sebelum jam empat sore agar tidak kehilangan cahaya terbaik...</p>
+              <a href="bukit-senja.html" class="btn btn-readmore">Read more</a>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <article class="card spot-card h-100">
+            <div class="card-media">
+              <img src="img/teluk-sunyi.jpg" class="card-img-top" alt="Foto Teluk Sunyi">
+              <span class="pill-loc">Pesisir selatan &bull; Pantai</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Teluk Sunyi</h3>
+              <p class="card-sub">Teluk Sunyi, hanya bisa dicapai saat air laut surut</p>
+            </div>
+            <div class="card-author">
+              <span class="avatar" aria-hidden="true">MA</span>
+              <span class="author-name">@Maya</span>
+              <label class="like" title="Suka"><input type="checkbox" class="visually-hidden" aria-label="Suka Teluk Sunyi"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.8 4.5 6.6 4.5c2 0 3.7 1.1 5.4 3 1.7-1.9 3.4-3 5.4-3 3.8 0 5.7 3.9 4.2 7.3C19.5 16.4 12 21 12 21z"/></svg></label>
+            </div>
+            <div class="card-body pt-0">
+              <p class="card-text">Pasir putih yang hanya bisa dicapai saat air laut surut. Cek tabel pasang surut sebelum berangkat...</p>
+              <a href="teluk-sunyi.html" class="btn btn-readmore">Read more</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS (ordered list = real sequence) -->
+  <section id="cara-kerja" class="section section-alt">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-5">
+          <h2 class="section-title">Cara kerja Hiden Spots</h2>
+          <p class="section-lead">Tiga langkah dari rasa penasaran sampai tiba di tujuan.</p>
+          <img src="img/peta.jpg" class="img-fluid rounded-img" alt="Peta lipat dan kompas di atas meja kayu">
+        </div>
+        <div class="col-lg-7">
+          <ol class="steps">
+            <li><h3>Pilih tempat</h3><p>Telusuri kartu tempat dan baca catatan jalurnya.</p></li>
+            <li><h3>Siapkan perlengkapan</h3><p>Setiap tempat punya daftar bawaan: air, sepatu, dan peta offline.</p></li>
+            <li><h3>Tinggalkan jejak, bukan sampah</h3><p>Bagikan temuanmu dan bawa pulang semua yang kamu bawa.</p></li>
+          </ol>
+          <h3 class="list-head">Aturan kami</h3>
+          <ul class="rules">
+            <li>Jangan sebarkan koordinat tempat yang rapuh.</li>
+            <li>Ikuti jalur yang sudah ada.</li>
+            <li>Izin dulu bila melewati lahan warga.</li>
+          </ul>
+          <p class="mt-3">Baca juga panduan <a href="https://www.leavenotrace.org" target="_blank" rel="noopener">Leave No Trace</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORM -->
+  <section id="kirim" class="section">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <h2 class="section-title">Kirim tempat rahasiamu</h2>
+          <p class="section-lead">Isi formulir ini. Kami baca semuanya dan menghubungimu lewat email.</p>
+          <div id="terkirim" class="alert alert-spot" role="alert">
+            Terkirim. Kami akan membaca ceritamu dan membalas lewat email.
+            <a href="#kirim" class="alert-close">Tutup</a>
+          </div>
+          <form id="formTempat" class="spot-form" action="#terkirim" method="get">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="nama" class="form-label">Nama</label>
+                <input type="text" class="form-control" id="nama" name="nama" placeholder="Nama lengkap" required minlength="3">
+                <div class="invalid-feedback">Isi nama minimal 3 huruf.</div>
+              </div>
+              <div class="col-md-6">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" name="email" placeholder="nama@email.com" required>
+                <div class="invalid-feedback">Masukkan email yang valid.</div>
+              </div>
+              <div class="col-md-6">
+                <label for="kategori" class="form-label">Jenis tempat</label>
+                <select class="form-select" id="kategori" name="kategori" required>
+                  <option value="" selected disabled>Pilih jenis</option>
+                  <option>Ngarai</option><option>Air terjun</option><option>Kafe</option>
+                  <option>Bukit</option><option>Pantai</option><option>Gua</option>
+                </select>
+                <div class="invalid-feedback">Pilih satu jenis tempat.</div>
+              </div>
+              <div class="col-md-6">
+                <span class="form-label d-block">Tingkat kesulitan</span>
+                <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="level" id="mudah" value="mudah" required><label class="form-check-label" for="mudah">Mudah</label></div>
+                <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="level" id="sedang" value="sedang"><label class="form-check-label" for="sedang">Sedang</label></div>
+                <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="level" id="berat" value="berat"><label class="form-check-label" for="berat">Berat</label></div>
+              </div>
+              <div class="col-12">
+                <label for="cerita" class="form-label">Ceritakan tempatnya</label>
+                <textarea class="form-control" id="cerita" name="cerita" rows="4" placeholder="Bagaimana cara menuju ke sana dan apa yang membuatnya istimewa?" required minlength="20"></textarea>
+                <div class="invalid-feedback">Tulis minimal 20 karakter.</div>
+              </div>
+              <div class="col-12">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="setuju" required>
+                  <label class="form-check-label" for="setuju">Tempat ini aman dikunjungi dan tidak melanggar aturan setempat.</label>
+                  <div class="invalid-feedback">Centang pernyataan ini untuk melanjutkan.</div>
+                </div>
+              </div>
+              <div class="col-12"><button type="submit" class="btn btn-spot btn-lg">Kirim tempat</button></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+    <p class="mb-0">&copy; 2026 Hiden Spots. Tugas Pemrograman Web.</p>
+    <p class="mb-0"><a href="#beranda">Kembali ke atas</a></p>
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal" id="modalTips" role="dialog" aria-modal="true" aria-labelledby="judulModal">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content spot-modal">
+      <div class="modal-header">
+        <h2 class="modal-title fs-4" id="judulModal">Tips sebelum berangkat</h2>
+        <a href="#tempat" class="btn-close btn-close-white" aria-label="Tutup"></a>
+      </div>
+      <div class="modal-body">
+        <ul class="rules">
+          <li>Beri tahu seseorang rute dan jam kembalimu.</li>
+          <li>Unduh peta offline, sinyal sering hilang.</li>
+          <li>Bawa air minum lebih dari yang kamu kira perlu.</li>
+        </ul>
+      </div>
+      <div class="modal-footer">
+        <a href="#tempat" class="btn btn-spot">Mengerti</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
