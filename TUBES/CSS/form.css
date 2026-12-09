@@ -1,0 +1,401 @@
+/* Hiden Spots - tema malam hutan dan cahaya kompas */
+:root {
+  --night: #080b12;
+  --ink: #0f141f;
+  --panel: #151c2b;
+  --line: #243049;
+  --amber: #ffcf7a;
+  --amber-dark: #e0a63e;
+  --moss: #5f8f4e;
+  --text: #e8e6df;
+  --muted: #9aa3b5;
+  --serif: "Playfair Display", Georgia, serif;
+  --sans: "Inter", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body.eco-body {
+  margin: 0;
+  background: var(--night);
+  color: var(--text);
+  font-family: var(--sans);
+  line-height: 1.7;
+}
+
+.eco-body h1,
+.eco-body h2,
+.eco-body h3,
+.eco-brand,
+.eco-body .eco-card-title {
+  font-family: var(--serif);
+}
+
+.eco-body a {
+  color: var(--amber);
+  transition: color .2s ease, background-color .2s ease, border-color .2s ease;
+}
+
+.eco-body a:hover {
+  color: #fff;
+}
+
+.eco-body :focus-visible {
+  outline: 3px solid var(--amber);
+  outline-offset: 3px;
+}
+
+/* Header dan navigasi */
+.eco-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--night);
+  border-bottom: 1px solid var(--line);
+}
+
+.eco-navbar {
+  padding: .9rem 0;
+  background: var(--night);
+}
+
+.eco-brand {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+}
+
+.eco-brand:hover {
+  color: var(--amber);
+}
+
+.eco-navbar .nav-link {
+  padding: .45rem .85rem;
+  border-radius: .5rem;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.eco-navbar .nav-link:hover,
+.eco-navbar .nav-link.active {
+  color: var(--amber);
+  background: rgba(255, 207, 122, .08);
+}
+
+.eco-navbar .navbar-toggler {
+  border-color: var(--line);
+}
+
+.eco-navbar .navbar-toggler:focus {
+  box-shadow: 0 0 0 .2rem rgba(255, 207, 122, .2);
+}
+
+/* Bagian pembuka */
+.eco-hero {
+  color: var(--text);
+  background:
+    linear-gradient(135deg, rgba(21, 28, 43, .97), rgba(15, 20, 31, .94));
+  border: 1px solid var(--line);
+  border-radius: 1.4rem 0 1.4rem 0 !important;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, .2);
+}
+
+.eco-title {
+  margin-bottom: 1rem;
+  color: var(--amber);
+  font-family: var(--serif);
+  font-size: clamp(1.8rem, 3.5vw, 2.7rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.eco-lead {
+  max-width: 58rem;
+  color: var(--muted);
+  font-size: 1.02rem;
+}
+
+.eco-checklist {
+  padding-left: 1.25rem;
+  color: var(--text);
+}
+
+.eco-checklist li {
+  margin-bottom: .4rem;
+}
+
+.eco-checklist li::marker {
+  color: var(--amber);
+}
+
+.eco-hero-img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: 1rem 0 1rem 0 !important;
+}
+
+/* Informasi penting */
+.eco-alert {
+  padding: 1rem 1.25rem;
+  color: var(--text);
+  background: rgba(95, 143, 78, .13);
+  border: 1px solid rgba(95, 143, 78, .55);
+  border-left: 4px solid var(--moss);
+  border-radius: .8rem;
+}
+
+.eco-btn-outline {
+  color: var(--amber);
+  background: transparent;
+  border: 1px solid var(--amber);
+  border-radius: .6rem 0 .6rem 0;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.eco-btn-outline:hover,
+.eco-btn-outline:focus {
+  color: #1a1405;
+  background: var(--amber);
+  border-color: var(--amber);
+}
+
+/* Form dan kartu informasi */
+.eco-card {
+  height: 100%;
+  color: var(--text);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 1.4rem 0 1.4rem 0;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .16);
+  transition: transform .2s ease, border-color .2s ease;
+}
+
+.eco-card:hover {
+  border-color: rgba(255, 207, 122, .55);
+  transform: translateY(-2px);
+}
+
+.eco-section-heading {
+  color: var(--amber);
+  font-family: var(--serif);
+  font-size: 1.55rem;
+  font-weight: 700;
+}
+
+.eco-card-title {
+  margin-bottom: .5rem;
+  color: var(--amber);
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.eco-card-text {
+  color: var(--muted);
+  font-size: .94rem;
+}
+
+/* Label dan input */
+.eco-label {
+  display: inline-block;
+  margin-bottom: .45rem;
+  color: var(--text);
+  font-size: .95rem;
+  font-weight: 600;
+}
+
+.eco-form .form-control.eco-input,
+.eco-form .form-select.eco-input {
+  min-height: 46px;
+  padding: .65rem .85rem;
+  color: var(--text);
+  background-color: var(--night);
+  border: 1px solid var(--line);
+  border-radius: .6rem;
+}
+
+.eco-form textarea.form-control.eco-input {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.eco-form .form-control.eco-input::placeholder {
+  color: #778196;
+  opacity: 1;
+}
+
+.eco-form .form-control.eco-input:focus,
+.eco-form .form-select.eco-input:focus {
+  color: var(--text);
+  background-color: var(--ink);
+  border-color: var(--amber);
+  box-shadow: 0 0 0 .2rem rgba(255, 207, 122, .16);
+}
+
+.eco-form .form-select.eco-input option {
+  color: var(--text);
+  background: var(--panel);
+}
+
+.eco-form .form-check {
+  margin-bottom: .45rem;
+}
+
+.eco-form .form-check-label {
+  color: var(--muted);
+}
+
+.eco-form .form-check-input {
+  background-color: var(--night);
+  border-color: #536078;
+}
+
+.eco-form .form-check-input:checked {
+  background-color: var(--amber-dark);
+  border-color: var(--amber-dark);
+}
+
+.eco-form .form-check-input:focus {
+  border-color: var(--amber);
+  box-shadow: 0 0 0 .2rem rgba(255, 207, 122, .16);
+}
+
+.eco-form .form-check-input:checked + .form-check-label {
+  color: var(--text);
+}
+
+/* Tombol */
+.eco-btn-primary,
+.eco-btn-secondary {
+  padding: .65rem 1.35rem;
+  border-radius: .6rem 0 .6rem 0;
+  font-weight: 600;
+  transition: background-color .2s ease, color .2s ease, transform .2s ease;
+}
+
+.eco-btn-primary {
+  color: #1a1405;
+  background: var(--amber);
+  border: 1px solid var(--amber);
+}
+
+.eco-btn-primary:hover,
+.eco-btn-primary:focus {
+  color: #1a1405;
+  background: #fff;
+  border-color: #fff;
+}
+
+.eco-btn-secondary {
+  color: var(--amber);
+  background: transparent;
+  border: 1px solid var(--amber);
+}
+
+.eco-btn-secondary:hover,
+.eco-btn-secondary:focus {
+  color: #1a1405;
+  background: var(--amber);
+  border-color: var(--amber);
+}
+
+/* Modal */
+.eco-modal {
+  overflow: hidden;
+  color: var(--text);
+  background: var(--panel);
+  border: 1px solid var(--amber);
+  border-radius: 1.2rem 0 1.2rem 0;
+}
+
+.eco-modal .modal-header,
+.eco-modal .modal-footer {
+  border-color: var(--line);
+}
+
+.eco-modal .modal-title {
+  color: var(--amber);
+  font-family: var(--serif);
+  font-weight: 700;
+}
+
+.eco-modal .modal-body {
+  color: var(--muted);
+}
+
+.eco-modal .modal-body li {
+  margin-bottom: .35rem;
+}
+
+.eco-modal .btn-close {
+  filter: invert(1) grayscale(1);
+}
+
+/* Footer */
+.eco-footer {
+  color: var(--muted);
+  background: var(--ink);
+  border-top: 1px solid var(--line);
+  font-size: .92rem;
+}
+
+.eco-footer-link {
+  color: var(--amber);
+  text-decoration: none;
+}
+
+.eco-footer-link:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* Responsif */
+@media (max-width: 991.98px) {
+  .eco-navbar .navbar-collapse {
+    padding-top: .8rem;
+  }
+
+  .eco-navbar .nav-link {
+    padding: .65rem .75rem;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .eco-brand {
+    font-size: 1.2rem;
+    letter-spacing: .08em;
+  }
+
+  .eco-hero {
+    padding: 1.5rem !important;
+  }
+
+  .eco-hero-img {
+    height: 210px;
+  }
+
+  .eco-card {
+    border-radius: 1rem 0 1rem 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
+}
